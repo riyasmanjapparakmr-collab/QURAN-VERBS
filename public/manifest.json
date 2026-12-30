@@ -1,0 +1,33 @@
+{
+  "id": "./",
+  "name": "Quranic Verb Conjugator",
+  "short_name": "QuranVerbs",
+  "description": "Learn Quranic Arabic verbs with Malayalam meanings, conjugation tables, flashcards, tense games, and Daily 5 Ayahs with Qira'at recitation.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "theme_color": "#0f172a",
+  "background_color": "#020617",
+  "lang": "ml",
+  "icons": [
+    {
+      "src": "./pwa-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./pwa-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./pwa-maskable-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

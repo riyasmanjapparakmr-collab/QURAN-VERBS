@@ -1,0 +1,6 @@
+{
+  "name": "Quranic Verb Meaning Finder",
+  "description": "ഖുർആനിലെ ക്രിയകളുടെ മലയാള അർത്ഥവും രൂപങ്ങളും പഠിക്കാം - Learn Quranic verbs with Malayalam meanings and their conjugate forms.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
